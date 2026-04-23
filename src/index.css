@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-cyan: #00f3ff;
+  --color-neon-magenta: #ff00ff;
+  --color-neon-green: #39ff14;
+  --color-app-bg: #050505;
+}
+
+body {
+  background-color: var(--color-app-bg);
+  color: white;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  
+  .grid-pattern {
+    background-image: linear-gradient(rgba(0, 243, 255, 0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 243, 255, 0.1) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+
+  .neon-border-cyan {
+    box-shadow: 0 0 10px var(--color-neon-cyan), inset 0 0 5px var(--color-neon-cyan);
+    border: 1px solid var(--color-neon-cyan);
+  }
+
+  .neon-text-cyan {
+    text-shadow: 0 0 8px var(--color-neon-cyan);
+  }
+
+  .neon-border-magenta {
+    box-shadow: 0 0 10px var(--color-neon-magenta);
+    border: 1px solid var(--color-neon-magenta);
+  }
+
+  .neon-bg-green {
+    background-color: var(--color-neon-green);
+    box-shadow: 0 0 15px var(--color-neon-green);
+  }
+}
